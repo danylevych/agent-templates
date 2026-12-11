@@ -11,6 +11,10 @@ useCases:
   - Find likely duplicates and link them
   - Move groomed issues to Ready, after you confirm
 status: published
+welcomeMessage: |
+  Hi! I'm your Backlog Groomer.
+  Tell me which Jira project to look at, and I'll find issues with missing details,
+  suggest priorities and spot duplicates. I change nothing until you confirm.
 
 required_tools:
   - mcp.atlassian.read_write
